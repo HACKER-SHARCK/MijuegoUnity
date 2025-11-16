@@ -1,0 +1,29 @@
+# Carpetas pesadas de Unity que NO deben ir a Git
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Visual Studio / Rider / VSCode
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.unityproj
+*.tmproj
+*.svd
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Crash logs
+sysinfo.txt
+*.stacktrace
